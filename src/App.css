@@ -1,0 +1,36 @@
+/* Make the page take full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Root container (wrap your layout in a div if needed) */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header and Footer take natural height */
+header {
+  flex: 0 0 auto;
+}
+
+/*
+flex: 0 0 auto; is a shorthand for three flex properties:
+
+flex-grow: 0;
+flex-shrink: 0;
+flex-basis: auto;
+
+*/
+/* Main expands to fill remaining space */
+main {
+  flex: 1 0 auto;
+}
+
+/* Footer stays at bottom */
+footer {
+  flex: 0 0 auto;
+}
